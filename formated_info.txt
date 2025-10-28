@@ -1,0 +1,88 @@
+
+stage time is from 9 feb until 29 july
+
+
+
+Onstage is magister, but for documententing hours worked
+
+Onstage must receive:
+a copy of the contract BEFORE starting the stage.
+a copy of the personal activity plan.
+a daily not of hours worked, sick days and vacations.
+
+
+Create a log book in which I write about what I have learned/done each week.
+
+create a document called personal activity plan. in which you write
+down what you plan to learn and work with in the company.
+
+
+
+the government only allows companies that have an "SBB" certificate:
+    # any of these software developer certificates are needed:
+
+        # newer version and companies CAN sign up for.
+        https://kwalificatie-mijn.s-bb.nl/kwalificatie/software-developer/cmVzdWx0YWF0VHlwZT01O2Rvc3NpZXJJZD0yZjQzNTU0Yi1lNzE2LTQzZDgtOWZmMi1mMzBjMzgyNGE1MjU7a3dhbGlmaWNhdGllSWQ9MA==
+        
+        # valid until 2030 and can NOT sign up for anymore.
+        https://kwalificatie-mijn.s-bb.nl/kwalificatie/software-developer/cmVzdWx0YWF0VHlwZT01O2Rvc3NpZXJJZD1iYWQwOWI1My0xYmMxLTQzM2EtOGVjMS02NTdkNzM5OWExZmQ7a3dhbGlmaWNhdGllSWQ9MA==
+    
+    
+    
+    # website to ask for certificate
+    https://www.s-bb.nl/bedrijven/erkenning-aanvragen-of-uitbreiden/
+
+
+# stages must be 1200 hours in course.
+https://www.rijksoverheid.nl/onderwerpen/schooltijden-en-onderwijstijd/overzicht-aantal-uren-onderwijstijd
+
+
+
+# timeline
+Contract Discussion:
+    The student and the school’s internship teacher will discuss the 
+    internship contract with the company/supervisor. 
+
+    Topics to cover include:
+        What the student will be learning during the internship.
+        Start and end dates of the contract.
+        Number of working hours per week.
+
+    Once an agreement has been reached, the student and company will sign the contract
+
+
+During the Internship:
+    The internship teacher will visit or call the company twice during a 10-week period.
+    During these check-ins, the teacher will discuss the student’s progress with the supervisor.
+    
+
+
+End of Internship:
+    The supervisor and internship teacher will evaluate and grade the student’s performance.
+
+    Rubric for evaluation:
+        Has the student completed the minimum required working hours?
+        Has the student performed sufficiently?
+        Are the claimed working hours accurate?
+
+
+
+#contract:
+
+    The supervisor will oversee the student daily.
+
+    The supervisor will record the hours worked by the student.
+
+    for every hour worked the student will receive 5 minutes of vacation time. (it's allowed to calculate on a monthly bases)
+
+    The company is responsible for any damage caused by the student unless
+    it is proven to be intentional, in which case responsibility falls on the student.
+
+    The student is required to keep company secrets confidential.
+
+
+
+
+
+
+
