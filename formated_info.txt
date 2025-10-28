@@ -32,8 +32,7 @@ the government only allows companies that have an "SBB" certificate:
     # website to ask for certificate
     https://www.s-bb.nl/bedrijven/erkenning-aanvragen-of-uitbreiden/
 
-
-# stages must be 1200 hours in course.
+# my school says 1350 hours of intership. the government says 1200 hours of intership.
 https://www.rijksoverheid.nl/onderwerpen/schooltijden-en-onderwijstijd/overzicht-aantal-uren-onderwijstijd
 
 
