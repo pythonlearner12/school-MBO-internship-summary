@@ -1,5 +1,4 @@
 
-stage time is from 9 feb until 29 july
 
 
 
@@ -16,13 +15,18 @@ Create a log book in which I write about what I have learned/done each week.
 create a document called personal activity plan. in which you write
 down what you plan to learn and work with in the company.
 
+either after each internship or after the second internship when coming back to school.
+You will give a presentation about what you have learned about during your internship(s).
+
+
+
 
 
 the government only allows companies that have an "SBB" certificate:
     # any of these software developer certificates are needed:
 
         # newer version and companies CAN sign up for.
-        https://kwalificatie-mijn.s-bb.nl/kwalificatie/software-developer/cmVzdWx0YWF0VHlwZT01O2Rvc3NpZXJJZD0yZjQzNTU0Yi1lNzE2LTQzZDgtOWZmMi1mMzBjMzgyNGE1MjU7a3dhbGlmaWNhdGllSWQ9MA==
+        https://kwalificatie-mijn.s-bb.nl/kwalificatie/software-developer/cmVzdWx0YWF0VHlwZT01O2t3YWxpZmljYXRpZUlkPTJmNDM1NTRiLWU3MTYtNDNkOC05ZmYyLWYzMGMzODI0YTUyNQ==
         
         # valid until 2030 and can NOT sign up for anymore.
         https://kwalificatie-mijn.s-bb.nl/kwalificatie/software-developer/cmVzdWx0YWF0VHlwZT01O2Rvc3NpZXJJZD1iYWQwOWI1My0xYmMxLTQzM2EtOGVjMS02NTdkNzM5OWExZmQ7a3dhbGlmaWNhdGllSWQ9MA==
@@ -32,13 +36,16 @@ the government only allows companies that have an "SBB" certificate:
     # website to ask for certificate
     https://www.s-bb.nl/bedrijven/erkenning-aanvragen-of-uitbreiden/
 
+
+to see whether a company already has the certificate look them up here: https://zoeken-mijn.s-bb.nl/
+
 # my school says 1350 hours of intership. the government says 1200 hours of intership.
 https://www.rijksoverheid.nl/onderwerpen/schooltijden-en-onderwijstijd/overzicht-aantal-uren-onderwijstijd
 
 
 
 # timeline
-Contract Discussion:
+POK Contract Discussion:
     The student and the school’s internship teacher will discuss the 
     internship contract with the company/supervisor. 
 
